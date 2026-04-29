@@ -1,0 +1,38 @@
+/* Write your code here. */
+.emogi-cart {
+  height: 150px;
+  width: 150px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff33;
+  background-size: cover;
+  border-radius: 10px;
+  margin: 10px;
+}
+.emog {
+  height: 40px;
+  width: 40px;
+}
+.btn {
+  border: none;
+  background: none;
+  height: 150px;
+  width: 150px;
+  cursor: pointer;
+}
+@media  (max-width: 576px) {
+  .emogi-cart{
+    height: 70px;
+  width: 70px;
+  }
+  .emog{
+    height: 25px;
+  width: 25px;
+  }
+  .btn{
+    height: 70px;
+  width: 70px;
+  }
+}

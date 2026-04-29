@@ -1,0 +1,72 @@
+/* Write your code here. */
+.nave-bare {
+  height: 80px;
+  width: 100%;
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff33;
+  align-self: flex-start;
+}
+.score-bord {
+  width: 250px;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+.logo {
+  display: flex;
+  width: 200px;
+  justify-content: space-between;
+}
+.logo-text {
+  color: #ffffff;
+  font-size: 26px;
+  font-family: 'Roboto';
+  font-weight: 600;
+}
+@media (max-width: 576px) {
+  .score-bord {
+    width: 250px;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .logo-imge {
+    height: 35px;
+    width: 40px;
+    margin-bottom: -10px;
+  }
+  .logo-text {
+    font-size: 18px;
+  }
+  .score1 {
+    order: 1;
+    font-size: 13px;
+  }
+  .logo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .score2 {
+    order: 2;
+    font-size: 13px;
+  }
+}
+.score1 {
+  font-size: 17px;
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-weight: 600;
+}
+.score2 {
+  font-size: 17px;
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-weight: 600;
+}

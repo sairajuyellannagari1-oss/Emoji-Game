@@ -1,0 +1,79 @@
+/* Write your code here. */
+.sub-container {
+  height: 500px;
+  width: 600px;
+  background-color: #ffffff33;
+  border-radius: 10px;
+  background-size: cover;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  align-self: center;
+  margin-top: 50px;
+}
+.win-los {
+  font-size: 30px;
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-weight: 600;
+}
+.scoore {
+  color: #6a59ff;
+  font-size: 30px;
+  font-weight: 600;
+  font-family: 'Roboto';
+}
+.best-scoore {
+  color: #3d3d3d;
+  font-size: 30px;
+  font-weight: 600;
+  font-family: 'Roboto';
+}
+.button {
+  height: 40px;
+  width: 120px;
+  background-color: #9796f0;
+  background-size: cover;
+  border-radius: 10px;
+  border: none;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 600;
+  font-family: 'Roboto';
+}
+
+@media (max-width: 576px) {
+  .image {
+    height: 95px;
+    width: 95px;
+  }
+
+  .sub-container {
+    height: 200px;
+    width: 250px;
+    padding: 8px;
+  }
+
+  .win-los {
+    font-size: 18px;
+    color: #ffffff;
+    font-family: 'Roboto';
+    font-weight: 600;
+  }
+
+  .button {
+    height: 35px;
+    width: 80px;
+    font-size: 14px;
+  }
+
+  .best-scoore {
+    font-size: 18px;
+  }
+
+  .scoore {
+    font-size: 18px;
+  }
+}

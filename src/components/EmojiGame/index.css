@@ -1,0 +1,98 @@
+/* Write your code here. */
+.main-bg {
+  background: linear-gradient(to bottom, #9796f0, #fbc7d4);
+  height: 100vh;
+  width: 100vw;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+}
+.main-starter {
+  background: linear-gradient(to bottom, #9796f0, #fbc7d4);
+  height: 100vh;
+  width: 100vw;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.text-hedding {
+  color: #ffffff;
+  font-size: 35px;
+  font-weight: 700;
+  font-family: 'Roboto';
+}
+.start-button {
+  height: 40px;
+  width: 120px;
+  background-color: #9796f0;
+  background-size: cover;
+  border-radius: 10px;
+  border: none;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 600;
+  font-family: 'Roboto';
+}
+.text {
+  color: black;
+  font-size: 24px;
+  font-weight: 600;
+  font-family: 'Roboto';
+  text-align: center;
+}
+.sratagy{
+  color: #6a59ff;
+  font-size: 24px;
+  font-weight: 600;
+  font-family: 'Bree Serif';
+  text-align: center;
+  margin: -10px;
+}
+.intro-container {
+  height: 400px;
+  width: 550px;
+  background-color: #ffffff33;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  border-radius: 15px;
+}
+.emog-card-container {
+  height: 400px;
+  width: 550px;
+  display: flex;
+  flex-wrap: wrap;
+  align-self: center;
+}
+@media (max-width: 576px) {
+  .emog-card-container {
+    height: 300px;
+    width: 350px;
+    display: flex;
+    flex-wrap: wrap;
+    align-self: center;
+  }
+  .intro-container {
+    height: 300px;
+    width: 250px;
+    border-radius: 17px;
+  }
+  .text {
+    font-size: 16px;
+  }
+  .start-button {
+    height: 35px;
+    width: 120px;
+    font-size: 17px;
+  }
+  .text-hedding {
+    font-size: 20px;
+  }
+}
